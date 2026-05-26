@@ -14,8 +14,8 @@ KTN_BANNER = r"""
 ██║  ██╗   ██║   ██║ ╚████║
 ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═══╝
 
-      [ AbuDabu Deobfuscator ]
-       by KTN | Python Tool
+[ AbuDabu Deobfuscator ]
+github.com/Swp-dev/AbuDabu-pythonObf-Deobfuscator/
 """
 
 
